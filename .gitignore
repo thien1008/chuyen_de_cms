@@ -1,0 +1,12 @@
+# Bỏ qua thư mục dữ liệu MySQL
+db_data/
+
+# Bỏ qua file socket
+*.sock
+
+# Bỏ qua file hệ thống khác nếu có
+*.pid
+*.cnf
+*.ibd
+*.frm
+*.log
